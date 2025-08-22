@@ -31,8 +31,6 @@ export async function findLegacyFiles(client: Client): Promise<Set<File>> {
     }
   }
 
-  console.log(...toMigrate.values());
-
   loadingAnimation.stop();
 
   return toMigrate;
