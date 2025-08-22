@@ -1,0 +1,15 @@
+{
+  "name": "rag-migration",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@botpress/client": "^1.22.0"
+  }
+}
